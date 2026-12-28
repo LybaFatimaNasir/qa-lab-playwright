@@ -1,0 +1,28 @@
+{
+  "name": "qa-lab-playwright",
+  "version": "1.0.0",
+  "description": "Personal practice lab for Playwright, TypeScript, Claude Code and MCP.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LybaFatimaNasir/qa-lab-playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/LybaFatimaNasir/qa-lab-playwright/issues"
+  },
+  "homepage": "https://github.com/LybaFatimaNasir/qa-lab-playwright#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
